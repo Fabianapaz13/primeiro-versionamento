@@ -1,0 +1,60 @@
+header{
+    border: 1px solid black;
+    background-color: blue;
+    
+}
+
+a{
+    color: white;
+    text-decoration: none;
+
+}
+a:hover{
+    opacity: 0.9;
+}
+
+
+.header-1{
+
+    border-bottom: ;
+}
+.header-2{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-right: 10px;
+
+    
+
+}
+
+.primeira-nav{
+    display: flex;
+    list-style-type: none;
+    justify-content: end;
+    
+    gap: 20px;
+}
+
+.primeira-nav a{
+
+
+}
+
+.segunda-nav{
+    display: flex;
+    list-style: none;
+    gap: 15px;
+    
+    align-items: center;
+    
+}
+
+img{
+    width: 100px;
+}
+
+ion-icon{
+    font-size: 20px;
+    color: white;
+}
